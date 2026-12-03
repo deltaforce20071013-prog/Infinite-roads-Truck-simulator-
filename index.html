@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <title>SKANIA S730 V8 Simulator</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+<div id="game">
+
+  <canvas id="scene"></canvas>
+
+  <header>
+    <div class="logo">SKANIA <span>S730 V8</span></div>
+    <div id="status">INITIALIZING</div>
+  </header>
+
+  <div id="loading">
+    <h1>SKANIA S730 V8</h1>
+    <p id="loadText">3D dunyo yuklanmoqda...</p>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <b id="progressValue">0%</b>
+  </div>
+
+  <div id="error" hidden>
+    Truck modeli yuklanmadi.
+    <br>
+    assets/skania_s730_v8.glb faylini tekshiring.
+  </div>
+
+  <div class="bottom">
+    <span>WORLD: 100 × 100 M</span>
+    <span>EXTERIOR CAMERA</span>
+  </div>
+
+  <div class="buttons">
+    <button id="cameraBtn">CAMERA</button>
+    <button id="resetBtn">RESET</button>
+  </div>
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
