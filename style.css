@@ -1,0 +1,147 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #101820;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+#scene {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 17px;
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(#0009, transparent);
+  pointer-events: none;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  font-size: 11px;
+  color: #aabccc;
+}
+
+#status {
+  font-size: 10px;
+  color: #d5e4ef;
+}
+
+#loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 280px;
+  padding: 22px;
+  text-align: center;
+  background: #101820eF;
+  border: 1px solid #536574;
+  border-radius: 12px;
+}
+
+#loading h1 {
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+
+#loading p {
+  font-size: 12px;
+  color: #b8c7d3;
+}
+
+.progress {
+  width: 100%;
+  height: 7px;
+  background: #34434f;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0 8px;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: #c8d8e5;
+  transition: width .15s;
+}
+
+#progressValue {
+  font-size: 13px;
+}
+
+.bottom {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  display: flex;
+  gap: 15px;
+  font-size: 9px;
+  color: white;
+  text-shadow: 0 1px 5px black;
+}
+
+.buttons {
+  position: absolute;
+  right: 15px;
+  bottom: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  background: #172532eF;
+  color: white;
+  border: 1px solid #8799a7;
+  border-radius: 7px;
+  padding: 12px 15px;
+  font-weight: bold;
+}
+
+#error {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #571f1f;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+@media (orientation: portrait) {
+  .logo {
+    font-size: 16px;
+  }
+
+  #status {
+    font-size: 8px;
+  }
+}
